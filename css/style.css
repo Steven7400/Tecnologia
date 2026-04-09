@@ -1,0 +1,710 @@
+/* Reset básico para limpiar márgenes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f7f6; /* Fondo suave para resaltar el header */
+}
+
+/* Configuración del Header */
+.navbar {
+    background-color: #ffffff;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* Sombra sutil */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Estilo del Logo */
+.logo a {
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: #333;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #007bff; /* Color de acento */
+}
+
+/* Enlaces de Navegación */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: #007bff;
+}
+
+/* Botón Primary */
+.btn-primary {
+    text-decoration: none;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive: Ocultar menú en móviles (básico) */
+@media (max-width: 768px) {
+    .nav-links, .nav-button {
+        display: none;
+    }
+}
+
+/* Variables de diseño */
+:root {
+    --primary-color: #6366f1; /* Indigo moderno */
+    --secondary-color: #a855f7; /* Púrpura */
+    --white: #ffffff;
+    --text-gray: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Contenedor Principal */
+.hero {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    /* Imagen de fondo de alta calidad */
+    background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Capa de profundidad */
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(15, 23, 42, 0.7) 0%, rgba(15, 23, 42, 0.9) 100%);
+    z-index: 1;
+}
+
+/* Contenido */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 800px;
+    padding: 0 20px;
+    color: var(--white);
+}
+
+.hero-tag {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    background: rgba(99, 102, 241, 0.1);
+    padding: 8px 16px;
+    border-radius: 50px;
+    border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 8vw, 4.5rem); /* Tamaño fluido según pantalla */
+    font-weight: 800;
+    margin: 20px 0;
+    line-height: 1.1;
+}
+
+.text-gradient {
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-description {
+    font-size: 1.2rem;
+    color: var(--text-gray);
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+/* Botones */
+.hero-actions {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 16px 35px;
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    color: white;
+    box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(99, 102, 241, 0.5);
+    filter: brightness(1.1);
+}
+
+.btn-outline {
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    backdrop-filter: blur(5px);
+}
+
+.btn-outline:hover {
+    background: white;
+    color: black;
+    border-color: white;
+}
+
+/* Responsividad para móviles */
+@media (max-width: 600px) {
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+:root {
+    --primary: #6366f1;
+    --secondary: #a855f7;
+    --dark-blue: #0f172a;
+    --light-slate: #f8fafc;
+    --body-text: #64748b;
+}
+
+.about-section {
+    padding: 100px 5%;
+    background-color: var(--light-slate);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Encabezado */
+.about-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.badge {
+    color: var(--primary);
+    background: rgba(99, 102, 241, 0.1);
+    padding: 6px 16px;
+    border-radius: 100px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.about-header h2 {
+    font-size: 3rem;
+    color: var(--dark-blue);
+    margin-top: 15px;
+    font-weight: 800;
+}
+
+/* Grid Principal */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+/* Lado Visual */
+.about-visual {
+    position: relative;
+}
+
+.image-wrapper img {
+    width: 100%;
+    border-radius: 24px;
+    box-shadow: 0 30px 60px -12px rgba(0,0,0,0.15);
+}
+
+.experience-card {
+    position: absolute;
+    bottom: -30px;
+    right: -20px;
+    background: var(--white, #fff);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    max-width: 180px;
+    text-align: center;
+}
+
+.exp-number {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+/* Lado de Información */
+.about-info h3 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: var(--dark-blue);
+}
+
+.about-info p {
+    line-height: 1.7;
+    color: var(--body-text);
+}
+
+.mission-vision-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.mv-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    transition: 0.3s ease;
+    border: 1px solid #eef2f6;
+}
+
+.mv-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+}
+
+.mv-card .icon {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.mv-card h4 {
+    margin-bottom: 10px;
+    color: var(--dark-blue);
+}
+
+/* Fila de Valores */
+.values-row {
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 40px;
+}
+
+.value-tag {
+    font-weight: 600;
+    color: var(--body-text);
+    font-size: 1.1rem;
+}
+
+/* Responsividad */
+@media (max-width: 992px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+    .about-header h2 { font-size: 2.2rem; }
+}
+
+:root {
+    --primary: #6366f1;
+    --dark: #0f172a;
+    --text: #64748b;
+    --bg-light: #f9fafb;
+}
+
+.services-section {
+    padding: 100px 5%;
+    background-color: var(--bg-light);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Encabezado */
+.section-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 60px;
+}
+
+.section-header h2 {
+    font-size: 3rem;
+    color: var(--dark);
+    font-weight: 800;
+}
+
+/* Grid System */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+/* Diseño de las Tarjetas */
+.service-card {
+    background: #ffffff;
+    padding: 45px 35px;
+    border-radius: 28px;
+    border: 1px solid #e5e7eb;
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Tarjeta Destacada */
+.service-card.featured {
+    background: var(--dark);
+    color: white;
+    transform: scale(1.05); /* Ligeramente más grande */
+    box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.3);
+}
+
+.service-card.featured h3 { color: white; }
+.service-card.featured p { color: #94a3b8; }
+
+/* Efecto Hover */
+.service-card:not(.featured):hover {
+    transform: translateY(-10px);
+    border-color: var(--primary);
+    box-shadow: 0 20px 40px rgba(99, 102, 241, 0.1);
+}
+
+/* Iconos */
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background: rgba(99, 102, 241, 0.1);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+}
+
+.service-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: var(--dark);
+}
+
+.service-card p {
+    line-height: 1.6;
+    color: var(--text);
+    margin-bottom: 20px;
+}
+
+/* Listas internas */
+.service-list {
+    list-style: none;
+    margin-top: auto; /* Empuja la lista al fondo */
+}
+
+.service-list li {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+}
+
+.service-list li::before {
+    content: "✓";
+    color: var(--primary);
+    margin-right: 10px;
+}
+
+.btn-text {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .service-card.featured {
+        transform: scale(1); /* Quitamos el zoom en móvil */
+    }
+}
+
+:root {
+    --primary: #6366f1;
+    --dark: #0f172a;
+    --body-text: #64748b;
+    --bg-white: #ffffff;
+}
+
+.testimonials-section {
+    padding: 100px 5%;
+    background-color: #f8fafc; /* Gris muy tenue para contrastar con tarjetas blancas */
+}
+
+.testimonials-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.testimonials-header h2 {
+    font-size: 2.8rem;
+    color: var(--dark);
+    font-weight: 800;
+}
+
+/* Grid de Testimonios */
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Tarjeta de Testimonio */
+.testimonial-card {
+    background: var(--bg-white);
+    padding: 40px;
+    border-radius: 24px;
+    position: relative;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+    border-color: var(--primary);
+}
+
+/* Resaltar la tarjeta central o destacada */
+.featured-testimonial {
+    border: 2px solid var(--primary);
+    background: linear-gradient(to bottom right, #ffffff, #f5f3ff);
+}
+
+/* Icono de Comillas */
+.quote-icon {
+    font-size: 5rem;
+    color: var(--primary);
+    opacity: 0.15;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-family: serif;
+}
+
+.testimonial-text {
+    font-size: 1.1rem;
+    font-style: italic;
+    color: var(--dark);
+    line-height: 1.6;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Autor del Testimonio */
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.testimonial-author img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #f1f5f9;
+}
+
+.author-info h4 {
+    color: var(--dark);
+    font-size: 1.1rem;
+    margin-bottom: 2px;
+}
+
+.author-info span {
+    color: var(--body-text);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .testimonials-header h2 { font-size: 2.2rem; }
+    .testimonial-card { padding: 30px; }
+}
+
+:root {
+    --primary: #6366f1;
+    --dark: #0f172a;
+    --white: #ffffff;
+}
+
+.portfolio-section {
+    padding: 100px 5%;
+    background-color: var(--white);
+}
+
+.portfolio-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.portfolio-header h2 {
+    font-size: 2.8rem;
+    color: var(--dark);
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+/* Rejilla Moderna */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Item del Portafolio */
+.portfolio-item {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden; /* Corta la imagen al hacer zoom */
+    height: 350px;
+    cursor: pointer;
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Capa de Información (Overlay) */
+.portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(15, 23, 42, 0.9) 0%, rgba(15, 23, 42, 0.2) 100%);
+    display: flex;
+    align-items: flex-end;
+    padding: 30px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.overlay-content {
+    transform: translateY(20px);
+    transition: transform 0.4s ease;
+}
+
+.category {
+    color: var(--primary);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.overlay-content h3 {
+    color: white;
+    font-size: 1.5rem;
+    margin: 5px 0 15px;
+}
+
+.view-project {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-bottom: 2px solid var(--primary);
+    padding-bottom: 4px;
+}
+
+/* EFECTOS AL PASAR EL MOUSE (HOVER) */
+.portfolio-item:hover img {
+    transform: scale(1.1); /* Zoom suave de la imagen */
+}
+
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1; /* Aparece el fondo oscuro */
+}
+
+.portfolio-item:hover .overlay-content {
+    transform: translateY(0); /* Sube el texto suavemente */
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .portfolio-header h2 { font-size: 2.2rem; }
+    .portfolio-item { height: 300px; }
+}
